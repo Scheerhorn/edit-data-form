@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edit Dispensary Data</title>
+</head>
+
+<body>
+
+    <h1>Edit Dispensary Data</h1>
+
+    <!-- ========================================================= -->
+    <!-- DISPENSARY SELECTOR -->
+    <!-- ========================================================= -->
+    <section>
+        <h2>Select a Dispensary</h2>
+        <select id="dispensarySelect">
+        <option value="">Loading...</option>
+        </select>
+    </section>
+
+
+    <!-- ========================================================= -->
+    <!-- DISPENSARY INFO (editable) -->
+    <!-- ========================================================= -->
+    <details id="editDispDetails" disabled>
+        <summary><strong>Edit Dispensary Information</strong></summary>
+
+        <div id="editDispensarySection">
+        <input id="edit_disp_name" placeholder="Dispensary Name" />
+        <input id="edit_disp_address" placeholder="Address" />
+        <input id="edit_disp_city" placeholder="City" />
+        <input id="edit_disp_state" placeholder="State (2 letters)" maxlength="2" />
+
+        <input id="edit_disp_lat" placeholder="Latitude" type="number" step="any" />
+        <input id="edit_disp_long" placeholder="Longitude" type="number" step="any" />
+
+        <select id="edit_disp_region">
+            <option value="">Select A Region</option>
+            <option value="southhaven">Southaven</option>
+            <option value="delta">Delta</option>
+            <option value="oxford">Oxford</option>
+            <option value="tupelo">Tupelo</option>
+            <option value="starkville">Starkville</option>
+            <option value="vicksburg">Vicksburg</option>
+            <option value="jackson">Jackson</option>
+            <option value="meridian">Meridian</option>
+            <option value="natchez">Natchez</option>
+            <option value="hattiesburg">Hattiesburg</option>
+            <option value="biloxi">Biloxi</option>
+        </select>
+        </div>
+    </details>
+
+
+    <!-- ========================================================= -->
+    <!-- DAILY DEALS EDITING -->
+    <!-- ========================================================= -->
+    <details id="editDealsDetails" disabled>
+        <summary><strong>Edit Daily Deals</strong></summary>
+        <div id="editDailyDealsSection"></div>
+    </details>
+
+
+    <!-- ========================================================= -->
+    <!-- HOURS EDITING -->
+    <!-- ========================================================= -->
+    <details id="editHoursDetails" disabled>
+        <summary><strong>Edit Store Hours</strong></summary>
+        <div id="editHoursSection"></div>
+    </details>
+
+
+    <!-- ========================================================= -->
+    <!-- SPECIALS EDITING -->
+    <!-- ========================================================= -->
+    <details id="editSpecialsDetails" disabled>
+        <summary><strong>Edit Specials</strong></summary>
+        <button id="addSpecialBtn">Add New Special</button>
+        <div id="editSpecialsSection"></div>
+    </details>
+
+
+    <!-- ========================================================= -->
+    <!-- SAVE BUTTON -->
+    <!-- ========================================================= -->
+    <button id="saveBtn" disabled>Save Changes</button>
+    <p id="editStatus"></p>
+
+
+    <!-- JS FILE -->
+    <script type="module" src="app.js"></script>
+
+</body>
+</html>
